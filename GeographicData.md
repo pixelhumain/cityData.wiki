@@ -23,7 +23,7 @@ Alas, no RDF content negociation with EulerGUI:
     eulergui https://www.wikidata.org/wiki/Q42 &
 http://www.wikidata.org/wiki/Wikidata:Database_download
 
-http://tools.wmflabs.org/wikidata-exports/rdf/exports/20150126/
+https://wikidata-exports.toolforge.org/rdf/exports/20150126/
 
 # INSEE
 
